@@ -1,6 +1,6 @@
 ## General 
 ### Who made BattleTabs? 
-BattleTabs was created by Brandon Wu and Mike Cann in late 2019. Since then, four more developers have joined, although one has since left. 
+BattleTabs was created by Brandon Wu and Mike Cann in late 2019. Since then, four more developers have joined, although one has since left. BattleTabs is now managed and updated under the parent company of Gangbusters Ltd., based in London, U.K.
 
 ### How long has BattleTabs been around? 
 BattleTabs has been around for about two-and-a-half years. 
