@@ -8,12 +8,14 @@ To report a player, simply go to their profile page by clicking on their avatar 
 **It is strongly recommended to report some if they:**
 - have an inappropriate name or fleet name 
 - are alt-farming 
+
 as the mods/devs can easily rectify this. 
 
 Other reasons for reporting include: 
 - hacking/cheating (see [My opponent is hacking!](https://github.com/Flyspeck101/BattleTabs-FAQ/wiki/Gameplay#my-opponent-is-hacking))
 - impersonation 
 - bullying 
+
 However, it is difficult for the mods/devs to deal with these circumstances. 
 
 ## Linking 
